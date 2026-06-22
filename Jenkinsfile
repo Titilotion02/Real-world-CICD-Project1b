@@ -58,8 +58,8 @@ pipeline {
                 sh """
                mvn sonar:sonar \
                   -Dsonar.projectKey=java-web-app \
-                  -Dsonar.host.url=http://3.91.216.149:9000 \
-                  -Dsonar.login=f76352b9cb814e8616a7c7a5a1871a408910238e
+                  -Dsonar.host.url=http://52.200.176.145:9000 \
+                  -Dsonar.login=7111c38be34a616763b9d976c9603a0f271860d1
                 """
                 }
             }
@@ -70,7 +70,7 @@ pipeline {
            nexusArtifactUploader(
               nexusVersion: 'nexus3',
               protocol: 'http',
-              nexusUrl: '34.204.11.168:8081',
+              nexusUrl: '54.89.82.213:8081',
               groupId: 'webapp',
               version: "${env.BUILD_ID}-${env.BUILD_TIMESTAMP}",
               repository: 'maven-project-releases',  //"${NEXUS_REPOSITORY}",
